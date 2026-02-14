@@ -1,0 +1,234 @@
+/* ===================================
+   微信聊天界面样式规范
+   =================================== */
+
+:root {
+  /* 颜色变量 */
+  --wechat-bg: #ededed;
+  --bubble-self: #95ec69;
+  --bubble-other: #ffffff;
+  --text-primary: #333333;
+  --text-secondary: #888888;
+  --border-radius: 6px;
+  --avatar-size: 40px;
+  --bubble-padding: 10px;
+  --spacing-avatar-bubble: 10px;
+  --spacing-message: 12px;
+}
+
+/* 基础样式 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    'Microsoft YaHei', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+/* ===================================
+   消息气泡样式
+   =================================== */
+
+.message {
+  display: flex;
+  margin-bottom: var(--spacing-message);
+  padding: 0 12px;
+}
+
+.message.self {
+  flex-direction: row-reverse;
+}
+
+.message .avatar {
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  border-radius: 4px;
+  flex-shrink: 0;
+  background-color: #e0e0e0;
+  overflow: hidden;
+}
+
+.message .avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.message.self .avatar {
+  margin-left: var(--spacing-avatar-bubble);
+}
+
+.message.other .avatar {
+  margin-right: var(--spacing-avatar-bubble);
+}
+
+.message .bubble {
+  max-width: 70%;
+  padding: var(--bubble-padding);
+  border-radius: var(--border-radius);
+  word-wrap: break-word;
+  word-break: break-all;
+  position: relative;
+}
+
+.message.self .bubble {
+  background-color: var(--bubble-self);
+}
+
+.message.other .bubble {
+  background-color: var(--bubble-other);
+}
+
+/* 气泡小箭头 */
+.message.self .bubble::after {
+  content: '';
+  position: absolute;
+  right: -6px;
+  top: 14px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 6px 0 6px 8px;
+  border-color: transparent transparent transparent var(--bubble-self);
+}
+
+.message.other .bubble::after {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 14px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 6px 8px 6px 0;
+  border-color: transparent var(--bubble-other) transparent transparent;
+}
+
+/* ===================================
+   时间戳样式
+   =================================== */
+
+.timestamp {
+  text-align: center;
+  margin: 16px 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.timestamp span {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* ===================================
+   图片消息
+   =================================== */
+
+.message.image .bubble {
+  padding: 0;
+  overflow: hidden;
+}
+
+.message.image .bubble img {
+  max-width: 100%;
+  display: block;
+  border-radius: var(--border-radius);
+}
+
+/* ===================================
+   红包样式
+   =================================== */
+
+.red-packet {
+  width: 200px;
+  background: linear-gradient(135deg, #fa5d5d 0%, #d93d3d 100%);
+  border-radius: 8px;
+  padding: 16px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.red-packet::before {
+  content: '¥';
+  position: absolute;
+  right: -20px;
+  top: -30px;
+  font-size: 80px;
+  opacity: 0.1;
+}
+
+.red-packet.pending {
+  background: linear-gradient(135deg, #fa5d5d 0%, #d93d3d 100%);
+}
+
+.red-packet.received,
+.red-packet.expired {
+  background: linear-gradient(135deg, #e8e8e8 0%, #d0d0d0 100%);
+  color: #999;
+}
+
+.red-packet-title {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.red-packet-amount {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.red-packet-remark {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* ===================================
+   转账样式
+   =================================== */
+
+.transfer {
+  width: 200px;
+  background-color: #fa9d3b;
+  border-radius: 8px;
+  padding: 16px;
+  color: white;
+}
+
+.transfer.pending {
+  background-color: #fa9d3b;
+}
+
+.transfer.received {
+  background-color: #7ed321;
+}
+
+.transfer.expired {
+  background-color: #e0e0e0;
+  color: #999;
+}
+
+.transfer-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.transfer-amount {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.transfer-status {
+  font-size: 12px;
+  margin-top: 4px;
+  opacity: 0.9;
+}

@@ -1,0 +1,63 @@
+{
+  "chatType": "group",
+  "title": "浙师大拼车群2(445)",
+  "backgroundColor": "#ededed",
+  "showPhoneFrame": true,
+  "darkMode": false,
+  "showChatName": true,
+  "self": {
+    "name": "momo",
+    "avatar": "/avatars/my-avatar.jpg",
+    "role": "own"
+  },
+  "other": {
+    "name": "对方",
+    "avatar": "/avatars/avatar-22.jpg",
+    "role": "other"
+  },
+  "messages": [
+    {
+      "type": "text",
+      "senderName": "23级汉语言文学",
+      "content": "明天去上海，3座，早上8点出发",
+      "rawTimestamp": "2026-01-21 09:08:00"
+    },
+    {
+      "type": "text",
+      "senderName": "24级应用心理学",
+      "content": "有人周五去绍兴吗？想拼个车",
+      "rawTimestamp": "2026-01-22 14:51:00"
+    },
+    {
+      "type": "text",
+      "senderName": "momo",
+      "content": "@所有人 💥 寒假也能省大钱，几十块钱就能体验几千块的快乐！\n🎁 扫码进群领福利：指定相机享租3天免1天、租7天免2天！\n💰 现在加入人人租校园专属社群，成为推广大使，寒假赚零花钱！",
+      "rawTimestamp": "2026-01-27 11:05:11"
+    },
+    {
+      "type": "image",
+      "senderName": "momo",
+      "content": "/images/ad.jpg",
+      "rawTimestamp": "2026-01-27 11:05:11"
+    }
+  ],
+  "autoTimestamp": true,
+  "timeInterval": 1,
+  "statusBarTime": "11:05",
+  "groupName": "浙师大拼车群2",
+  "groupMemberCount": 445,
+  "groupMembers": [
+    {
+      "name": "23级汉语言文学",
+      "avatar": "/avatars/avatar-1.jpg"
+    },
+    {
+      "name": "24级应用心理学",
+      "avatar": "/avatars/avatar-19.jpg"
+    },
+    {
+      "name": "momo",
+      "avatar": "/avatars/my-avatar.jpg"
+    }
+  ]
+}

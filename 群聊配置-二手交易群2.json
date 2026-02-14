@@ -1,0 +1,63 @@
+{
+  "chatType": "group",
+  "title": "浙师大二手交易群2(456)",
+  "backgroundColor": "#ededed",
+  "showPhoneFrame": true,
+  "darkMode": false,
+  "showChatName": true,
+  "self": {
+    "name": "momo",
+    "avatar": "/avatars/my-avatar.jpg",
+    "role": "own"
+  },
+  "other": {
+    "name": "对方",
+    "avatar": "/avatars/avatar-9.jpg",
+    "role": "other"
+  },
+  "messages": [
+    {
+      "type": "text",
+      "senderName": "23级英语",
+      "content": "回家出东西，教材8折",
+      "rawTimestamp": "2026-01-21 09:12:00"
+    },
+    {
+      "type": "text",
+      "senderName": "25级物理学",
+      "content": "有人要四级耳机吗，全新15",
+      "rawTimestamp": "2026-01-22 10:43:00"
+    },
+    {
+      "type": "text",
+      "senderName": "momo",
+      "content": "@所有人 💥 寒假也能省大钱，几十块钱就能体验几千块的快乐！\n🎁 扫码进群领福利：指定相机享租3天免1天、租7天免2天！\n💰 现在加入人人租校园专属社群，成为推广大使，寒假赚零花钱！",
+      "rawTimestamp": "2026-01-27 11:03:23"
+    },
+    {
+      "type": "image",
+      "senderName": "momo",
+      "content": "/images/ad.jpg",
+      "rawTimestamp": "2026-01-27 11:03:23"
+    }
+  ],
+  "autoTimestamp": true,
+  "timeInterval": 1,
+  "statusBarTime": "11:03",
+  "groupName": "浙师大二手交易群2",
+  "groupMemberCount": 456,
+  "groupMembers": [
+    {
+      "name": "23级英语",
+      "avatar": "/avatars/avatar-3.jpg"
+    },
+    {
+      "name": "25级物理学",
+      "avatar": "/avatars/avatar-6.jpg"
+    },
+    {
+      "name": "momo",
+      "avatar": "/avatars/my-avatar.jpg"
+    }
+  ]
+}

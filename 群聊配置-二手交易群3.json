@@ -1,0 +1,63 @@
+{
+  "chatType": "group",
+  "title": "浙师大二手交易群3(389)",
+  "backgroundColor": "#ededed",
+  "showPhoneFrame": true,
+  "darkMode": false,
+  "showChatName": true,
+  "self": {
+    "name": "momo",
+    "avatar": "/avatars/my-avatar.jpg",
+    "role": "own"
+  },
+  "other": {
+    "name": "对方",
+    "avatar": "/avatars/avatar-28.jpg",
+    "role": "other"
+  },
+  "messages": [
+    {
+      "type": "text",
+      "senderName": "24级软件工程",
+      "content": "出一个机械键盘，用了半年，80出",
+      "rawTimestamp": "2026-01-22 09:33:00"
+    },
+    {
+      "type": "text",
+      "senderName": "23级财务管理",
+      "content": "出个小台灯，可充电，20块",
+      "rawTimestamp": "2026-01-23 14:51:00"
+    },
+    {
+      "type": "text",
+      "senderName": "momo",
+      "content": "@所有人 💥 寒假也能省大钱，几十块钱就能体验几千块的快乐！\n🎁 扫码进群领福利：指定相机享租3天免1天、租7天免2天！\n💰 现在加入人人租校园专属社群，成为推广大使，寒假赚零花钱！",
+      "rawTimestamp": "2026-01-27 11:03:41"
+    },
+    {
+      "type": "image",
+      "senderName": "momo",
+      "content": "/images/ad.jpg",
+      "rawTimestamp": "2026-01-27 11:03:41"
+    }
+  ],
+  "autoTimestamp": true,
+  "timeInterval": 1,
+  "statusBarTime": "11:03",
+  "groupName": "浙师大二手交易群3",
+  "groupMemberCount": 389,
+  "groupMembers": [
+    {
+      "name": "24级软件工程",
+      "avatar": "/avatars/avatar-13.jpg"
+    },
+    {
+      "name": "23级财务管理",
+      "avatar": "/avatars/avatar-17.jpg"
+    },
+    {
+      "name": "momo",
+      "avatar": "/avatars/my-avatar.jpg"
+    }
+  ]
+}

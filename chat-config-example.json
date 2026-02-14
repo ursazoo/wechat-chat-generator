@@ -1,0 +1,68 @@
+{
+  "chatType": "group",
+  "title": "浙师大二手交易群1(341)",
+  "groupName": "浙师大二手交易群1",
+  "groupMemberCount": 341,
+  "backgroundColor": "#ededed",
+  "showPhoneFrame": true,
+  "darkMode": false,
+  "showChatName": true,
+  "self": {
+    "name": "momo",
+    "avatar": "https://driver-coach.oss-cn-hangzhou.aliyuncs.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260126100703_182_155.jpg",
+    "role": "own"
+  },
+  "groupName": "浙师大二手交易群1",
+  "groupMembers": [
+    {
+      "name": "25级英语",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=25jiyingyu"
+    },
+    {
+      "name": "22级物理",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=22jiwuli"
+    },
+    {
+      "name": "22级音乐",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=22jiyinyue"
+    },
+    {
+      "name": "momo",
+      "avatar": "https://driver-coach.oss-cn-hangzhou.aliyuncs.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260126100703_182_155.jpg"
+    }
+  ],
+  "messages": [
+    {
+      "type": "text",
+      "senderName": "25级英语",
+      "content": "出一个几乎全新的折叠晾衣架，30自提",
+      "rawTimestamp": "2026-01-23 14:40:00"
+    },
+    {
+      "type": "text",
+      "senderName": "22级物理",
+      "content": "Switch出二手，日版续航版，带健身环大冒险和塞尔达，一共1800",
+      "rawTimestamp": "2026-01-23 15:30:00"
+    },
+    {
+      "type": "text",
+      "senderName": "22级音乐",
+      "content": "出一个吉他，雅马哈FG800，买了三个月没弹几次，600出。",
+      "rawTimestamp": "2026-01-25 09:10:00"
+    },
+    {
+      "type": "text",
+      "senderName": "momo",
+      "content": "@所有人 💥 寒假也能省大钱，几十块钱就能体验几千块的快乐！\n🎁 扫码进群领福利：指定相机享租3天免1天、租7天免2天！\n💰 现在加入人人租校园专属社群，成为推广大使，寒假赚零花钱！",
+      "rawTimestamp": "2026-01-27 11:03:00"
+    },
+    {
+      "type": "image",
+      "senderName": "momo",
+      "content": "https://driver-coach.oss-cn-hangzhou.aliyuncs.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260126100653_180_155.jpg",
+      "rawTimestamp": "2026-01-27 11:03:00"
+    }
+  ],
+  "autoTimestamp": true,
+  "timeInterval": 1
+}

@@ -1,0 +1,63 @@
+{
+  "chatType": "group",
+  "title": "浙师大二手交易群4(412)",
+  "backgroundColor": "#ededed",
+  "showPhoneFrame": true,
+  "darkMode": false,
+  "showChatName": true,
+  "self": {
+    "name": "momo",
+    "avatar": "/avatars/my-avatar.jpg",
+    "role": "own"
+  },
+  "other": {
+    "name": "对方",
+    "avatar": "/avatars/avatar-23.jpg",
+    "role": "other"
+  },
+  "messages": [
+    {
+      "type": "text",
+      "senderName": "23级计算机科学与技术",
+      "content": "出一个显示器，24寸，200自提",
+      "rawTimestamp": "2026-01-23 10:24:00"
+    },
+    {
+      "type": "text",
+      "senderName": "24级经济学",
+      "content": "出一箱牛奶，还有半个月过期，30",
+      "rawTimestamp": "2026-01-24 14:56:00"
+    },
+    {
+      "type": "text",
+      "senderName": "momo",
+      "content": "@所有人 💥 寒假也能省大钱，几十块钱就能体验几千块的快乐！\n🎁 扫码进群领福利：指定相机享租3天免1天、租7天免2天！\n💰 现在加入人人租校园专属社群，成为推广大使，寒假赚零花钱！",
+      "rawTimestamp": "2026-01-27 11:03:59"
+    },
+    {
+      "type": "image",
+      "senderName": "momo",
+      "content": "/images/ad.jpg",
+      "rawTimestamp": "2026-01-27 11:03:59"
+    }
+  ],
+  "autoTimestamp": true,
+  "timeInterval": 1,
+  "statusBarTime": "11:04",
+  "groupName": "浙师大二手交易群4",
+  "groupMemberCount": 412,
+  "groupMembers": [
+    {
+      "name": "23级计算机科学与技术",
+      "avatar": "/avatars/avatar-5.jpg"
+    },
+    {
+      "name": "24级经济学",
+      "avatar": "/avatars/avatar-16.jpg"
+    },
+    {
+      "name": "momo",
+      "avatar": "/avatars/my-avatar.jpg"
+    }
+  ]
+}

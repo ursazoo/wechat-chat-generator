@@ -1,0 +1,67 @@
+{
+  "chatType": "group",
+  "title": "浙师大二手交易群1(341)",
+  "backgroundColor": "#ededed",
+  "showPhoneFrame": true,
+  "darkMode": false,
+  "showChatName": true,
+  "statusBarTime": "11:03",
+  "self": {
+    "name": "momo",
+    "avatar": "/avatars/my-avatar.jpg",
+    "role": "own"
+  },
+  "groupName": "浙师大二手交易群1",
+  "groupMembers": [
+    {
+      "name": "25级英语",
+      "avatar": "/avatars/avatar-1.jpg"
+    },
+    {
+      "name": "22级物理",
+      "avatar": "/avatars/avatar-2.jpg"
+    },
+    {
+      "name": "22级音乐",
+      "avatar": "/avatars/avatar-3.jpg"
+    },
+    {
+      "name": "momo",
+      "avatar": "/avatars/my-avatar.jpg"
+    }
+  ],
+  "messages": [
+    {
+      "type": "text",
+      "senderName": "25级英语",
+      "content": "出一个几乎全新的折叠晾衣架，30自提",
+      "rawTimestamp": "2026-01-23 14:40:00"
+    },
+    {
+      "type": "text",
+      "senderName": "22级物理",
+      "content": "Switch出二手，日版续航版，带健身环大冒险和塞尔达，一共1800",
+      "rawTimestamp": "2026-01-23 15:30:00"
+    },
+    {
+      "type": "text",
+      "senderName": "22级音乐",
+      "content": "出一个吉他，雅马哈FG800，买了三个月没弹几次，600出。",
+      "rawTimestamp": "2026-01-25 09:10:00"
+    },
+    {
+      "type": "text",
+      "senderName": "momo",
+      "content": "@所有人 💥 寒假也能省大钱，几十块钱就能体验几千块的快乐！🎁\n扫码进群领福利：指定相机享租3天免1天、租7天免2天！💰 现在加入人人租校园专属社群，成为推广大使，寒假赚零花钱！",
+      "rawTimestamp": "2026-01-27 11:03:00"
+    },
+    {
+      "type": "image",
+      "senderName": "momo",
+      "content": "/images/ad.jpg",
+      "rawTimestamp": "2026-01-27 11:03:00"
+    }
+  ],
+  "autoTimestamp": true,
+  "timeInterval": 1
+}
